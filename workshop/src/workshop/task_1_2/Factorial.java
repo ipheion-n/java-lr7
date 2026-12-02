@@ -9,7 +9,7 @@ public class Factorial {
 
 
     public static long factorial(long i) {
-        // Option 2: LongStream.rangeClosed + reduce
+      
         return LongStream.rangeClosed(1, i).reduce(1, (a, b) -> a * b);
 
     }
