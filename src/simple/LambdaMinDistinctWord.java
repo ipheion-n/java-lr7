@@ -14,10 +14,10 @@ import java.util.function.ToLongFunction;
  */
 public class LambdaMinDistinctWord {
 
-    /** Кількість різних символів у слові. */
+    
     static final ToLongFunction<String> DISTINCT = word -> word.chars().distinct().count();
 
-    /** Знаходить слово з мінімальною кількістю різних символів. Stream.min при рівності повертає перший елемент. */
+   
     static final Function<String, String[]> FIND = text -> text == null || text.isBlank()
             ? new String[0]
             : Arrays.stream(text.trim().split("\\s+"))
